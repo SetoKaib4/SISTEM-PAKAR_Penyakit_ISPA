@@ -4,7 +4,7 @@ $db_host = 'localhost';
 $db_port = '5432';
 $db_name = 'spk_ispa';
 $db_user = 'postgres';
-$db_pass = getenv('DB_PASS') ?: 'root';   // ganti 'root' dengan password posgre
+$db_pass = getenv('DB_PASS') ?: 'Tehgelas123';   // ganti 'Tehgelas123' dengan password posgre
 
 try {
     $db = new PDO("pgsql:host=$db_host;port=$db_port;dbname=$db_name", $db_user, $db_pass, [
