@@ -2,7 +2,7 @@
 
 $db_host = 'localhost';
 $db_port = '5432';
-$db_name = 'spk_ispa';
+$db_name = 'SISTEM-PAKAR_Penyakit_ISPA';
 $db_user = 'postgres';
 $db_pass = getenv('DB_PASS') ?: 'Tehgelas123';   // ganti 'Tehgelas123' dengan password posgre
 
