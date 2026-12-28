@@ -172,12 +172,6 @@ spk-ispa/
 | c | G11 + G12 | Pertusis (batuk rejan) 79,50%, dari 4 kandidat |
 | d | G13 + G15 | Bronkitis 79,56%, dari 4 kandidat |
 
-## Catatan terhadap Jurnal
-
-- Kode P9 (Stenosis subglotik) adalah penyesuaian karena tabel penyakit dan tabel aturan di jurnal tidak konsisten.
-- Hitungan manual Case 1 di jurnal (0,76) memakai MD G09 = 0,1, padahal Tabel 5 mencantumkan 0,01. Hasil yang benar 0,841.
-- Teks solusi penyakit dan peringatan tanda bahaya bukan dari jurnal.
-- Beberapa nama gejala dan penyakit diringkas.
 
 ## Disclaimer
 
